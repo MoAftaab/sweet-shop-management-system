@@ -66,20 +66,20 @@ export const uploadImage = async (id: string, file: File) => {
 
 // Cart API
 export const getCart = async () => {
-    const res = await api.get('/cart');
+    const res = await api.get('/api/cart');
     return res.data;
 };
 
 export const addToCart = async (sweetId: string, quantity: number) => {
-    await api.post('/cart', { sweetId, quantity });
+    await api.post('/api/cart', { sweetId, quantity });
 };
 
 export const updateCartItem = async (sweetId: string, quantity: number) => {
-    await api.put('/cart', { sweetId, quantity });
+    await api.put('/api/cart', { sweetId, quantity });
 };
 
 export const removeFromCart = async (sweetId: string) => {
-    await api.delete(`/cart/${sweetId}`);
+    await api.delete(`/api/cart/${sweetId}`);
 };
 
 export const logout = () => {
