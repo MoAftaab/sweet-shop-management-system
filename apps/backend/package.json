@@ -4,11 +4,9 @@
   "description": "Sweet Shop Backend",
   "main": "src/server.ts",
   "scripts": {
-    "dev": "node src/server.ts",
+    "dev": "nodemon src/server.ts",
     "build": "tsc",
-    "start": "node dist/server.js",
-    "test": "jest",
-    "lint": "echo \"Skipping lint\""
+    "start": "node dist/server.js"
   },
   "dependencies": {
     "bcrypt": "^5.1.1",
@@ -36,6 +34,6 @@
     "supertest": "^6.3.4",
     "ts-jest": "^29.1.2",
     "ts-node": "^10.9.2",
-    "typescript": "^5.3.3"
+    "typescript": "^5.9.3"
   }
 }
