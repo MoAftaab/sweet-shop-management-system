@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { getSweet, purchaseSweet, getUser } from '../../lib/api';
+import { getSweet, purchaseSweet, getUser } from '../../../lib/api';
 
 export default function SweetDetail({ params }: { params: { id: string } }) {
     const [sweet, setSweet] = useState<any>(null);
