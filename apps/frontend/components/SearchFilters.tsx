@@ -16,7 +16,7 @@ export default function SearchFilters({ onSearch }: Props) {
     useEffect(() => {
         const timer = setTimeout(() => {
             onSearch({ q, category, minPrice, maxPrice });
-        }, 3000); // 3 second debounce
+        }, 2000); // 3 second debounce
 
         return () => clearTimeout(timer);
     }, [q, category, minPrice, maxPrice, onSearch]);
