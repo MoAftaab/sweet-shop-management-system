@@ -286,16 +286,16 @@ AI assisted with:
 ### Home Page - Sweet Collection
 ![Home Page](ScreenShots/WhatsApp%20Image%202025-12-13%20at%2017.51.23_0539ceca.jpg)
 
-### Sweet Details
+### Landing Page
 ![Sweet Details](ScreenShots/WhatsApp%20Image%202025-12-13%20at%2017.51.31_7b9dc0c6.jpg)
 
-### Search & Filters
+### Login Page
 ![Search Filters](ScreenShots/WhatsApp%20Image%202025-12-13%20at%2017.52.15_6007b1a6.jpg)
 
 ### Admin Dashboard
 ![Admin Dashboard](ScreenShots/WhatsApp%20Image%202025-12-13%20at%2017.54.37_712d1cf3.jpg)
 
-### Shopping Cart
+### Admin Page
 ![Shopping Cart](ScreenShots/WhatsApp%20Image%202025-12-13%20at%2017.55.21_a5a2e6c6.jpg)
 
 ## 🚀 Getting Started
