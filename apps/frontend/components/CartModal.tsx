@@ -62,7 +62,7 @@ export default function CartModal({ isOpen, onClose }: CartModalProps) {
                                     <div className="flex justify-between items-center">
                                         <div className="flex items-center border border-gray-200 rounded-lg h-8">
                                             <button
-                                                onClick={() => updateQuantity(item.id, item.quantity - 1)}
+                                                onClick={() => updateQuantity(item.sweet_id, item.quantity - 1)}
                                                 className="px-2 hover:bg-gray-50 text-gray-600 h-full flex items-center"
                                                 disabled={item.quantity <= 1}
                                             >
@@ -70,14 +70,14 @@ export default function CartModal({ isOpen, onClose }: CartModalProps) {
                                             </button>
                                             <span className="w-8 text-center text-sm font-medium">{item.quantity}</span>
                                             <button
-                                                onClick={() => updateQuantity(item.id, item.quantity + 1)}
+                                                onClick={() => updateQuantity(item.sweet_id, item.quantity + 1)}
                                                 className="px-2 hover:bg-gray-50 text-gray-600 h-full flex items-center"
                                             >
                                                 <Plus size={14} />
                                             </button>
                                         </div>
                                         <button
-                                            onClick={() => removeFromCart(item.id)}
+                                            onClick={() => removeFromCart(item.sweet_id)}
                                             className="text-red-500 hover:bg-red-50 p-1.5 rounded-lg transition-colors"
                                         >
                                             <Trash2 size={18} />

@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_URL = 'https://sweet-shop-management-system-ovkb.onrender.com/api';
+const API_URL = 'https://sweet-shop-management-system-ovkb.onrender.com';
 
 const api = axios.create({
     baseURL: API_URL,
@@ -15,50 +15,50 @@ api.interceptors.request.use((config) => {
 });
 
 export const login = async (email: string, password: string) => {
-    const res = await api.post('/auth/login', { email, password });
+    const res = await api.post('/api/auth/login', { email, password });
     localStorage.setItem('token', res.data.token);
     localStorage.setItem('user', JSON.stringify(res.data.user));
     return res.data;
 };
 
 export const register = async (email: string, password: string, name: string, role?: string, adminSecret?: string) => {
-    const res = await api.post('/auth/register', { email, password, name, role, adminSecret });
+    const res = await api.post('/api/auth/register', { email, password, name, role, adminSecret });
     return res.data;
 };
 
 export const getSweets = async (params?: any) => {
-    const res = await api.get('/sweets', { params });
+    const res = await api.get('/api/sweets', { params });
     return res.data;
 };
 
 export const getSweet = async (id: string) => {
-    const res = await api.get(`/sweets/${id}`);
+    const res = await api.get(`/api/sweets/${id}`);
     return res.data;
 };
 
 export const purchaseSweet = async (id: string, quantity: number) => {
-    const res = await api.post(`/sweets/${id}/purchase`, { quantity });
+    const res = await api.post(`/api/sweets/${id}/purchase`, { quantity });
     return res.data;
 };
 
 export const createSweet = async (data: any) => {
-    const res = await api.post('/sweets', data);
+    const res = await api.post('/api/sweets', data);
     return res.data;
 };
 
 export const updateSweet = async (id: string, data: any) => {
-    const res = await api.put(`/sweets/${id}`, data);
+    const res = await api.put(`/api/sweets/${id}`, data);
     return res.data;
 };
 
 export const deleteSweet = async (id: string) => {
-    await api.delete(`/sweets/${id}`);
+    await api.delete(`/api/sweets/${id}`);
 };
 
 export const uploadImage = async (id: string, file: File) => {
     const formData = new FormData();
     formData.append('file', file);
-    const res = await api.post(`/sweets/${id}/image`, formData, {
+    const res = await api.post(`/api/sweets/${id}/image`, formData, {
         headers: { 'Content-Type': 'multipart/form-data' },
     });
     return res.data;

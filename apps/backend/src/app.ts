@@ -2,13 +2,13 @@ import express from 'express';
 import cors from 'cors';
 import authRoutes from './routes/auth';
 import sweetsRoutes from './routes/sweets';
+import cartRoutes from './routes/cart';
 
 const app = express();
 
 app.use(cors());
 app.use(express.json());
 
-import cartRoutes from './routes/cart';
 
 // Routes
 app.use('/api/auth', authRoutes);
